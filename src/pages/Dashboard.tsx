@@ -125,15 +125,8 @@ const Dashboard: React.FC = () => {
       date: "Nov 13",
       category: "Utilities",
     },
-    {
-      id: 5,
-      name: "Freelance Project",
-      amount: "+$1,200.00",
-      date: "Nov 12",
-      category: "Income",
-    },
   ];
-const dispatch = useAppDispatch();
+  const dispatch = useAppDispatch();
   const navigate = useNavigate();
   useAppSelector((state) => state.auth);
 
@@ -214,9 +207,10 @@ const dispatch = useAppDispatch();
         </div>
 
         <div className="absolute bottom-6 left-0 right-0 px-6">
-          <button 
-          onClick={handleLogout}
-          className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-gray-400 hover:bg-red-500/10 hover:text-red-400 transition-all duration-300">
+          <button
+            onClick={handleLogout}
+            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-gray-400 hover:bg-red-500/10 hover:text-red-400 transition-all duration-300"
+          >
             <LogOut size={20} />
             {isSidebarOpen && <span className="font-medium">Logout</span>}
           </button>
